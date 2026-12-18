@@ -10,13 +10,13 @@ Check out my content on [LinkedIn](https://www.linkedin.com/in/sergedoubinski/re
 
 | Date | Tool | What I'm using it for |
 | --- | --- | --- |
-| Nov 15 | <img src="assets/feed-icons/agent-desktop.png" width="24" height="24" alt=""> [agent-desktop](https://github.com/vercel-labs/agent-desktop) | macOS virtual machines for agent automation |
-| Nov 15 | <img src="assets/feed-icons/simslim.png" width="24" height="24" alt=""> [SimSlim](https://github.com/MobAI-App/simslim) | Reducing iOS simulator resource usage |
-| Nov 14 | <img src="assets/feed-icons/webmcp.png" width="24" height="24" alt=""> [WebMCP](https://github.com/webmachinelearning/webmcp) | Exposing website tools to browser agents |
-| Nov 7 | <img src="assets/feed-icons/temporal.svg" width="24" height="24" alt=""> [Temporal self-hosted](https://docs.temporal.io/self-hosted-guide/deployment) | Durable workflow execution and automatic retries |
-| Nov 7 | <img src="assets/feed-icons/cloudflare.png" width="24" height="24" alt=""> [Cloudflare Tunnel + Access](https://developers.cloudflare.com/cloudflare-one/) | Secure access to private applications |
-| Oct 31 | <img src="assets/feed-icons/treg.svg" width="24" height="24" alt=""> [Treg REA growth skill](https://treg.to/skills/rea-growth/SKILL.md) | Researching acquisition channels and growth experiments |
-| Oct 30 | <img src="assets/feed-icons/amp.png" width="24" height="24" alt=""> [Amp self-hosted Orbs](https://ampcode.com/docs/orbs/self-hosted) | Self-hosted coding agents |
-| Oct 30 | <img src="assets/feed-icons/omarchy.png" width="24" height="24" alt=""> [Omarchy](https://omarchy.org/) | Linux development environment and remote workflows |
+| Dec 18 | <img src="assets/feed-icons/deepmind.png" width="24" height="24" alt=""> [Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/) | Generating images from text and visual references |
+| Dec 17 | <img src="assets/feed-icons/node.png" width="24" height="24" alt=""> [Chat evals in Node.js](https://nodejs.org/api/assert.html) | Comparing AI responses against a scoring rubric |
+| Dec 10 | <img src="assets/feed-icons/trimesh.svg" width="24" height="24" alt=""> [Trimesh](https://trimesh.org/) | Modeling 3D assemblies and checking clearances |
+| Dec 10 | <img src="assets/feed-icons/threejs.png" width="24" height="24" alt=""> [Three.js](https://threejs.org/) | Exploring 3D models in the browser |
+| Dec 10 | <img src="assets/feed-icons/mitsuba.png" width="24" height="24" alt=""> [Mitsuba 3](https://www.mitsuba-renderer.org/) | Rendering 3D scenes with realistic lighting |
+| Dec 10 | <img src="assets/feed-icons/chrome.png" width="24" height="24" alt=""> [Chrome Extensions (Manifest V3)](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3) | Customizing web pages with content scripts |
+| Dec 10 | <img src="assets/feed-icons/railway.png" width="24" height="24" alt=""> [Railway](https://docs.railway.com/deployments) | Managing application deployments and services |
+| Dec 4 | <img src="assets/feed-icons/fastmail.png" width="24" height="24" alt=""> [Fastmail JMAP](https://www.fastmail.com/dev/) | Syncing email changes in real time |
 
 [Website](https://www.signhill.com/serge/) · [Writing](https://www.signhill.com/serge/writing/) · [Get in touch](mailto:serge@signhill.com)
