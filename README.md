@@ -17,6 +17,6 @@ Check out my content on [LinkedIn](https://www.linkedin.com/in/sergedoubinski/re
 | Dec 10 | <img src="assets/feed-icons/mitsuba.png" width="24" height="24" alt=""> [Mitsuba 3](https://www.mitsuba-renderer.org/) | Rendering 3D scenes with realistic lighting |
 | Dec 10 | <img src="assets/feed-icons/chrome.png" width="24" height="24" alt=""> [Chrome Extensions (Manifest V3)](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3) | Customizing web pages with content scripts |
 | Dec 10 | <img src="assets/feed-icons/railway.png" width="24" height="24" alt=""> [Railway](https://docs.railway.com/deployments) | Managing application deployments and services |
-| Dec 4 | <img src="assets/feed-icons/fastmail.png" width="24" height="24" alt=""> [Fastmail JMAP](https://www.fastmail.com/dev/) | Syncing email changes in real time |
+| Dec 4 | <img src="assets/feed-icons/openai.png" width="24" height="24" alt=""> [OpenAI Decisions](https://developers.openai.com/api/docs/guides/decisions) | Classifying content and routing requests by confidence |
 
 [Website](https://www.signhill.com/serge/) · [Writing](https://www.signhill.com/serge/writing/) · [Get in touch](mailto:serge@signhill.com)
